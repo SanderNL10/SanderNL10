@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" fill="none">
+  <defs>
+    <clipPath id="bannerClip">
+      <rect width="900" height="180" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bannerClip)">
+    <!-- Left half: Dutch flag -->
+    <rect x="0" y="0" width="450" height="60" fill="#AE1C28"/>
+    <rect x="0" y="60" width="450" height="60" fill="#FFFFFF"/>
+    <rect x="0" y="120" width="450" height="60" fill="#21468B"/>
+
+    <!-- Right half: Polish flag -->
+    <rect x="450" y="0" width="450" height="90" fill="#FFFFFF"/>
+    <rect x="450" y="90" width="450" height="90" fill="#DC143C"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="178.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
+</svg>

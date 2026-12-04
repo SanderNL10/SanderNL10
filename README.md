@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header-nl-pl.svg" width="100%" alt="Sander — Software & AI-Assisted Development" />
+  <img src="assets/flags-banner.svg" width="100%" alt="Netherlands & Poland" />
 </div>
 
 <br />
