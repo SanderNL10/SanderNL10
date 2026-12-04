@@ -1,56 +1,35 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B192E"/>
-      <stop offset="55%" stop-color="#0F2747"/>
-      <stop offset="100%" stop-color="#091526"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0F17"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 40) rotate(25) scale(340 160)">
-      <stop offset="0%" stop-color="#4CC2FF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#4CC2FF" stop-opacity="0"/>
+    <radialGradient id="subtleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 95) scale(260 150)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 180) rotate(-20) scale(280 140)">
-      <stop offset="0%" stop-color="#1A85D6" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#1A85D6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent" x1="60" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#74D1FF"/>
-      <stop offset="100%" stop-color="#1A85D6"/>
-    </linearGradient>
-    <clipPath id="flagClip"><rect x="782" y="34" width="54" height="36" rx="6"/></clipPath>
+    <clipPath id="nlClip"><rect x="772" y="65" width="72" height="48" rx="7"/></clipPath>
   </defs>
 
-  <rect width="900" height="210" rx="16" fill="url(#bg)"/>
-  <rect width="900" height="210" rx="16" fill="url(#glow1)"/>
-  <rect width="900" height="210" rx="16" fill="url(#glow2)"/>
-  <rect x="0.75" y="0.75" width="898.5" height="208.5" rx="15.25" stroke="#4CC2FF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect width="900" height="190" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="190" rx="14" fill="url(#subtleGlow)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
 
-  <!-- Subtle architectural grid accents -->
-  <g stroke="#74D1FF" stroke-opacity="0.06" stroke-width="1">
-    <line x1="0" y1="70" x2="900" y2="70"/>
-    <line x1="0" y1="140" x2="900" y2="140"/>
-    <line x1="620" y1="0" x2="620" y2="210"/>
-    <line x1="760" y1="0" x2="760" y2="210"/>
+  <!-- Subtle architectural vertical divider -->
+  <line x1="732" y1="36" x2="732" y2="154" stroke="#30363D" stroke-opacity="0.7" stroke-width="1"/>
+
+  <!-- Typography -->
+  <text x="56" y="88" fill="#F0F6FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Sander</text>
+  <text x="56" y="122" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Software &amp; AI-Assisted Development</text>
+  <rect x="56" y="140" width="64" height="3" rx="1.5" fill="#3B82F6"/>
+
+  <!-- Crisp Dutch Flag (Netherlands) -->
+  <g clip-path="url(#nlClip)">
+    <rect x="772" y="65" width="72" height="16" fill="#AE1C28"/>
+    <rect x="772" y="81" width="72" height="16" fill="#FFFFFF"/>
+    <rect x="772" y="97" width="72" height="16" fill="#21468B"/>
   </g>
-
-  <!-- Minimal geometric AI node emblem -->
-  <g transform="translate(64, 58)">
-    <rect width="64" height="64" rx="16" fill="#10294D" stroke="#4CC2FF" stroke-opacity="0.35" stroke-width="1.5"/>
-    <circle cx="32" cy="32" r="16" stroke="url(#accent)" stroke-width="3.5"/>
-    <circle cx="32" cy="32" r="5" fill="#9BE0FF"/>
-  </g>
-
-  <!-- Title & subtitle -->
-  <text x="152" y="92" fill="#F0F7FF" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">Sander</text>
-  <text x="152" y="126" fill="#9BC2E6" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400">Building software, tools &amp; experiments with AI</text>
-  <rect x="152" y="144" width="120" height="3.5" rx="2" fill="url(#accent)"/>
-
-  <!-- Dutch flag badge top-right -->
-  <g clip-path="url(#flagClip)">
-    <rect x="782" y="34" width="54" height="12" fill="#AE1C28"/>
-    <rect x="782" y="46" width="54" height="12" fill="#FFFFFF"/>
-    <rect x="782" y="58" width="54" height="12" fill="#21468B"/>
-  </g>
-  <rect x="782.5" y="34.5" width="53" height="35" rx="5.5" stroke="#FFFFFF" stroke-opacity="0.25"/>
-  <text x="809" y="88" text-anchor="middle" fill="#8FB8DE" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">NL</text>
+  <rect x="772.5" y="65.5" width="71" height="47" rx="6.5" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="808" y="132" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4">NETHERLANDS</text>
 </svg>

@@ -1,0 +1,113 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" fill="none">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="geminiGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4E86F8"/>
+      <stop offset="50%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+    <linearGradient id="agGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="45%" stop-color="#34A853"/>
+      <stop offset="75%" stop-color="#FBBC05"/>
+      <stop offset="100%" stop-color="#EA4335"/>
+    </linearGradient>
+    <linearGradient id="pyBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#387EB8"/>
+      <stop offset="100%" stop-color="#366994"/>
+    </linearGradient>
+    <linearGradient id="pyYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE052"/>
+      <stop offset="100%" stop-color="#FFC331"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Claude Code -->
+  <g transform="translate(0, 0)">
+    <rect width="140" height="124" rx="12" fill="url(#card)" stroke="#30363D" stroke-width="1.2"/>
+    <g transform="translate(50, 22)">
+      <rect width="40" height="40" rx="10" fill="#D97757" fill-opacity="0.16" stroke="#D97757" stroke-opacity="0.4"/>
+      <!-- Claude sunburst mark -->
+      <g stroke="#D97757" stroke-width="2.4" stroke-linecap="round">
+        <line x1="20" y1="9" x2="20" y2="31"/>
+        <line x1="9" y1="20" x2="31" y2="20"/>
+        <line x1="12.2" y1="12.2" x2="27.8" y2="27.8"/>
+        <line x1="27.8" y1="12.2" x2="12.2" y2="27.8"/>
+      </g>
+      <circle cx="20" cy="20" r="3.2" fill="#D97757"/>
+    </g>
+    <text x="70" y="86" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Claude Code</text>
+    <text x="70" y="104" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">AI Engineering</text>
+  </g>
+
+  <!-- 2. Antigravity -->
+  <g transform="translate(152, 0)">
+    <rect width="140" height="124" rx="12" fill="url(#card)" stroke="#30363D" stroke-width="1.2"/>
+    <g transform="translate(50, 22)">
+      <rect width="40" height="40" rx="10" fill="#4285F4" fill-opacity="0.14" stroke="#4285F4" stroke-opacity="0.38"/>
+      <!-- Stylized Antigravity A-chevron -->
+      <path d="M11 30 L20 10 L29 30" stroke="url(#agGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M14.5 24 Q20 19 25.5 24" stroke="#8AB4F8" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    </g>
+    <text x="70" y="86" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Antigravity</text>
+    <text x="70" y="104" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Agentic IDE</text>
+  </g>
+
+  <!-- 3. Gemini -->
+  <g transform="translate(304, 0)">
+    <rect width="140" height="124" rx="12" fill="url(#card)" stroke="#30363D" stroke-width="1.2"/>
+    <g transform="translate(50, 22)">
+      <rect width="40" height="40" rx="10" fill="#8B72CB" fill-opacity="0.16" stroke="#8B72CB" stroke-opacity="0.4"/>
+      <!-- Gemini 4-point sparkle -->
+      <path d="M20 7 C20.8 14.5 25.5 19.2 33 20 C25.5 20.8 20.8 25.5 20 33 C19.2 25.5 14.5 20.8 7 20 C14.5 19.2 19.2 14.5 20 7 Z" fill="url(#geminiGrad)"/>
+    </g>
+    <text x="70" y="86" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Gemini</text>
+    <text x="70" y="104" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">AI Models</text>
+  </g>
+
+  <!-- 4. Windows -->
+  <g transform="translate(456, 0)">
+    <rect width="140" height="124" rx="12" fill="url(#card)" stroke="#30363D" stroke-width="1.2"/>
+    <g transform="translate(50, 22)">
+      <rect width="40" height="40" rx="10" fill="#0078D4" fill-opacity="0.16" stroke="#0078D4" stroke-opacity="0.4"/>
+      <!-- Windows 11 4-pane logo -->
+      <rect x="10" y="10" width="9" height="9" rx="1" fill="#38BDF8"/>
+      <rect x="21" y="10" width="9" height="9" rx="1" fill="#38BDF8"/>
+      <rect x="10" y="21" width="9" height="9" rx="1" fill="#0284C7"/>
+      <rect x="21" y="21" width="9" height="9" rx="1" fill="#0284C7"/>
+    </g>
+    <text x="70" y="86" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Windows</text>
+    <text x="70" y="104" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Desktop OS</text>
+  </g>
+
+  <!-- 5. C++ -->
+  <g transform="translate(608, 0)">
+    <rect width="140" height="124" rx="12" fill="url(#card)" stroke="#30363D" stroke-width="1.2"/>
+    <g transform="translate(50, 22)">
+      <rect width="40" height="40" rx="10" fill="#00599C" fill-opacity="0.22" stroke="#659AD2" stroke-opacity="0.45"/>
+      <!-- C++ hexagon emblem -->
+      <polygon points="20,7 31,13.5 31,26.5 20,33 9,26.5 9,13.5" fill="#00599C"/>
+      <text x="20" y="24" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">C++</text>
+    </g>
+    <text x="70" y="86" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">C++</text>
+    <text x="70" y="104" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Native Apps</text>
+  </g>
+
+  <!-- 6. Python -->
+  <g transform="translate(760, 0)">
+    <rect width="140" height="124" rx="12" fill="url(#card)" stroke="#30363D" stroke-width="1.2"/>
+    <g transform="translate(50, 22)">
+      <rect width="40" height="40" rx="10" fill="#3776AB" fill-opacity="0.16" stroke="#3776AB" stroke-opacity="0.4"/>
+      <!-- Clean geometric Python dual-snake emblem -->
+      <path d="M20 9 C14.5 9 14.8 11.4 14.8 11.4 L14.8 14.2 L20.2 14.2 L20.2 15.2 L12.6 15.2 C12.6 15.2 9.5 14.8 9.5 19.9 C9.5 25 12.2 24.8 12.2 24.8 L14.2 24.8 L14.2 22.3 C14.2 22.3 14.1 19.6 16.9 19.6 L21.8 19.6 C21.8 19.6 24.5 19.6 24.5 17 L24.5 11.8 C24.5 11.8 24.9 9 20 9 Z" fill="url(#pyBlue)"/>
+      <circle cx="17.2" cy="11.8" r="1.1" fill="#FFFFFF"/>
+      <path d="M20 31 C25.5 31 25.2 28.6 25.2 28.6 L25.2 25.8 L19.8 25.8 L19.8 24.8 L27.4 24.8 C27.4 24.8 30.5 25.2 30.5 20.1 C30.5 15 27.8 15.2 27.8 15.2 L25.8 15.2 L25.8 17.7 C25.8 17.7 25.9 20.4 23.1 20.4 L18.2 20.4 C18.2 20.4 15.5 20.4 15.5 23 L15.5 28.2 C15.5 28.2 15.1 31 20 31 Z" fill="url(#pyYellow)"/>
+      <circle cx="22.8" cy="28.2" r="1.1" fill="#0D1117"/>
+    </g>
+    <text x="70" y="86" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Python</text>
+    <text x="70" y="104" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Scripting &amp; AI</text>
+  </g>
+</svg>
